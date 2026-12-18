@@ -1,63 +1,33 @@
-import '/src/css/App.css';
-import HighlightBackground from './components/HighlightBackground/HighlightBackground';
-import Name from './components/Name/Name';
-import { LeftSection, RightSection } from './components/LeftRight/leftright';
-import About from './components/About/about';
-import TableOfContents from './components/TableOfContents/TableOfContents';
-import Work from './components/ResumeSection/Work/Work';
-import SpaceBetween from './components/SpaceBetween/spaceBetween';
-import Projects from './components/ResumeSection/Projects/Projects';
-
-import { useState, useEffect, useRef } from 'react'
-import Headline from './components/Headline/Headline';
-import Socials from './components/Socials/Socials';
-import Volunteer from './components/ResumeSection/Volunteer/volunteer';
+import About from './components/About/About';
+import Community from './components/Community/Community';
+import Contact from './components/Contact/Contact';
+import Education from './components/Education/Education';
+import Experience from './components/Experience/Experience';
+import Footer from './components/Footer/Footer';
+import Hero from './components/Hero/Hero';
+import Nav from './components/Nav/Nav';
+import SelectedWork from './components/SelectedWork/SelectedWork';
 
 export default function App() {
-  const aboutRef = useRef(null);
-  const experienceRef = useRef(null);
-  const projectsRef = useRef(null);
-  const volunteerRef = useRef(null);
-
-  const [fadeIn, setFadeIn] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setFadeIn(true);
-    }, 1000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <>
-      <HighlightBackground />
-      <div className={`container ${fadeIn ? 'fade-in' : 'transparent'}`}>
-        <LeftSection>
-          <Name />
+      <a href="#main" className="skipLink">
+        Skip to content
+      </a>
 
-          <TableOfContents aboutRef={aboutRef} experienceRef={experienceRef} projectsRef={projectsRef} volunteerRef={volunteerRef}/>
+      <Nav />
 
-          <Socials />
-        </LeftSection>
+      <main id="main">
+        <Hero />
+        <About />
+        <Experience />
+        <SelectedWork />
+        <Education />
+        <Community />
+        <Contact />
+      </main>
 
-        <RightSection>
-          <div ref={aboutRef} />
-          <About />
-
-          <Headline headlineText='EXPERIENCE' ref={experienceRef} />
-          <SpaceBetween size='xl' />
-          <Work />
-
-          <Headline headlineText='PROJECTS' ref={projectsRef} />
-          <SpaceBetween size='xl' />
-          <Projects />
-
-          <Headline headlineText='VOLUNTEERISM' ref={volunteerRef} />
-          <SpaceBetween size='xl' />
-          <Volunteer />
-        </RightSection> 
-      </div>
+      <Footer />
     </>
   );
 }

@@ -1,0 +1,43 @@
+:root {
+  /* ---------- Color ----------
+     Secondary text was darkened from the #757972 starting token to #686C65,
+     the lightest value on the same warm-grey hue that clears WCAG AA for
+     normal text on BOTH backgrounds (5.00:1 on --c-bg, 4.65:1 on --c-bg-alt).
+     Every other token is unchanged from the supplied palette. */
+  --c-bg: #f8f7f3;
+  --c-bg-alt: #f0efe9;
+  --c-text: #242824; /* 13.95:1 on --c-bg */
+  --c-text-2: #686c65;
+  --c-accent: #3b5043; /* 8.11:1 on --c-bg */
+  --c-rule: #e3e1d9;
+  --c-rule-strong: #d3d0c5;
+
+  /* ---------- Type families ---------- */
+  --f-display: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
+  --f-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+
+  /* ---------- Fluid type scale ---------- */
+  --t-display: clamp(3.25rem, 2rem + 5.5vw, 5.75rem); /* 52 → 92 */
+  --t-h2: clamp(2rem, 1.45rem + 2.1vw, 2.75rem); /* 32 → 44 */
+  --t-h3: clamp(1.25rem, 1.1rem + 0.55vw, 1.5rem); /* 20 → 24 */
+  --t-lede: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem); /* 17 → 20 */
+  --t-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem); /* 16 → 18 */
+  --t-small: 0.9375rem; /* 15 */
+  --t-meta: 0.8125rem; /* 13 */
+
+  /* ---------- Layout ---------- */
+  --w-shell: 1120px;
+  --w-measure: 680px;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --rail: 9.5rem;
+  --rail-gap: clamp(2.5rem, 5vw, 4.5rem);
+  /* Inner rail shared by the experience and work rows so the two sections
+     align. Wide enough for the longest year span ("2025 — Present") at 13px. */
+  --rail-inner: 8rem;
+  --section-pad: clamp(3.75rem, 8vw, 7rem);
+  --nav-h: 4.25rem;
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 240ms;
+}

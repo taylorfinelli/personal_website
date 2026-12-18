@@ -1,0 +1,79 @@
+.intro {
+  max-width: var(--w-measure);
+  margin-top: -0.5rem;
+  font-size: var(--t-lede);
+  line-height: 1.6;
+  color: var(--c-text-2);
+}
+
+.list {
+  display: grid;
+  margin-top: clamp(2.25rem, 4vw, 3rem);
+  max-width: 34rem;
+  border-top: 1px solid var(--c-rule);
+}
+
+.row {
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 56px;
+  padding-block: 0.75rem;
+  transition: color var(--dur) var(--ease);
+}
+
+.icon {
+  color: var(--c-text-2);
+  flex: none;
+  transition: color var(--dur) var(--ease);
+}
+
+.label {
+  font-size: var(--t-meta);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-text-2);
+  width: 5.5rem;
+  flex: none;
+  transition: color var(--dur) var(--ease);
+}
+
+.value {
+  font-size: var(--t-small);
+  overflow-wrap: anywhere;
+}
+
+.arrow {
+  margin-left: auto;
+  color: var(--c-text-2);
+  flex: none;
+  transition: transform var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+
+.link:hover,
+.link:focus-visible {
+  color: var(--c-accent);
+}
+
+.link:hover .icon,
+.link:hover .label,
+.link:hover .arrow,
+.link:focus-visible .icon,
+.link:focus-visible .label,
+.link:focus-visible .arrow {
+  color: var(--c-accent);
+}
+
+.link:hover .arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 29.99rem) {
+  .label {
+    display: none;
+  }
+}
