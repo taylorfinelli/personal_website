@@ -23,7 +23,7 @@
 
 .span {
   font-size: var(--t-meta);
-  line-height: 1.5;
+  line-height: var(--rail-lh);
   letter-spacing: 0.06em;
   color: var(--c-text-2);
   font-variant-numeric: tabular-nums;
@@ -33,6 +33,7 @@
 
 .organization {
   font-size: var(--t-h3);
+  line-height: var(--heading-lh);
   letter-spacing: -0.015em;
 }
 
@@ -71,8 +72,8 @@
     gap: clamp(1.5rem, 3vw, 2.5rem);
   }
 
-  /* Drops the year onto the baseline of the organization name. */
+  /* Centre the year span on the organization name. */
   .span {
-    padding-top: 0.5rem;
+    padding-top: var(--rail-offset-h3);
   }
 }

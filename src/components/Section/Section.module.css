@@ -19,6 +19,7 @@
   align-items: baseline;
   gap: 0.75rem;
   font-size: var(--t-meta);
+  line-height: var(--rail-lh);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--c-text-2);
@@ -31,6 +32,7 @@
 
 .heading {
   font-size: var(--t-h2);
+  line-height: var(--heading-lh);
   margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
 }
 
@@ -48,7 +50,7 @@
     position: sticky;
     top: calc(var(--nav-h) + 1.75rem);
     align-self: start;
-    /* Nudge the rail label onto the heading's cap height. */
-    padding-top: 0.75rem;
+    /* Centre the label on the section heading. */
+    padding-top: var(--rail-offset-h2);
   }
 }

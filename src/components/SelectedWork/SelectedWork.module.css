@@ -25,13 +25,15 @@
 
 .number {
   font-size: var(--t-meta);
+  line-height: var(--rail-lh);
   letter-spacing: 0.08em;
   color: var(--c-accent);
   font-variant-numeric: tabular-nums;
 }
 
 .name {
-  font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem);
+  font-size: var(--t-project);
+  line-height: var(--heading-lh);
   letter-spacing: -0.02em;
 }
 
@@ -97,7 +99,8 @@
     gap: clamp(1.5rem, 3vw, 2.5rem);
   }
 
+  /* Centre the row number on the project name. */
   .number {
-    padding-top: 0.6rem;
+    padding-top: var(--rail-offset-project);
   }
 }
