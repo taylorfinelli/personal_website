@@ -4,8 +4,9 @@ export const workIntro =
   'A selection of projects and technical work spanning artificial intelligence, software engineering, and real-world problem-solving.';
 
 /**
- * Links are only included where a verified public URL exists. ezrez, Barbell
- * and the AI evaluation work have no public link, so none is shown.
+ * Order here is the order on the page; SelectedWork derives the row numbers
+ * from the array index. Links are only included where a verified public URL
+ * exists — projects without one simply omit `links`.
  */
 export const projects: Project[] = [
   {
@@ -14,6 +15,13 @@ export const projects: Project[] = [
     description:
       'Designed and developed evaluation tooling using large language models to assess AI-generated outputs. The work focused on improving evaluation workflows and enabling more structured assessment of AI system performance.',
     topics: ['LLM evaluation', 'Automation', 'AI reliability'],
+  },
+  {
+    name: 'Small Business AI Automation',
+    category: 'Applied AI · Independent project',
+    description:
+      'Designed and implemented AI-powered automation workflows for a Vietnamese coffee business, integrating existing business tools to automate sales analysis and vendor opportunity discovery. Leveraged event-driven and scheduled workflows to deliver actionable business intelligence while minimizing infrastructure costs and operational complexity.',
+    topics: ['AI automation', 'Event-driven workflows', 'Square POS', 'Business intelligence'],
   },
   {
     name: 'ezrez',
