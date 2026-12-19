@@ -1,9 +1,15 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
+import { HERO_NAME_ID } from '../../constants';
 import { navItems, site } from '../../data/site';
 import { useActiveSection } from '../../hooks/useActiveSection';
+import { useScrolledPast } from '../../hooks/useScrolledPast';
 import styles from './Nav.module.css';
 
 const SECTION_IDS = navItems.map((item) => item.href.slice(1));
+
+/** Matches --nav-h (4.25rem), so the name hands off exactly as the hero
+ *  heading slips behind the header rather than at the viewport edge. */
+const NAV_HEIGHT_PX = 68;
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -11,6 +17,12 @@ export default function Nav() {
   const toggleRef = useRef<HTMLButtonElement>(null);
   const panelId = useId();
   const active = useActiveSection(SECTION_IDS);
+
+  // The hero already states the name at full size, so the header holds it back
+  // until the hero heading scrolls away. Keep it on screen while the mobile
+  // panel is open, where it is the only thing identifying the page.
+  const heroNamePassed = useScrolledPast(HERO_NAME_ID, NAV_HEIGHT_PX);
+  const showBrand = heroNamePassed || open;
 
   const close = useCallback(() => setOpen(false), []);
 
@@ -51,7 +63,14 @@ export default function Nav() {
     <header className={styles.nav} data-scrolled={scrolled}>
       <nav aria-label="Primary" className="shell">
         <div className={styles.inner}>
-          <a href="#top" className={styles.brand} onClick={close}>
+          <a
+            href="#top"
+            className={styles.brand}
+            data-visible={showBrand}
+            tabIndex={showBrand ? undefined : -1}
+            aria-hidden={showBrand ? undefined : true}
+            onClick={close}
+          >
             {site.name}
           </a>
 

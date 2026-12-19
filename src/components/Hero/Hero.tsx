@@ -1,3 +1,4 @@
+import { HERO_NAME_ID } from '../../constants';
 import { heroMeta, links, site } from '../../data/site';
 import { ArrowIcon, GithubIcon, LinkedInIcon } from '../Icons';
 import styles from './Hero.module.css';
@@ -10,7 +11,9 @@ export default function Hero() {
           <div>
             {/* Location is carried by the "Based in" row of the detail list,
                 so it is deliberately not repeated above the name. */}
-            <h1 className={styles.name}>{site.name}</h1>
+            <h1 id={HERO_NAME_ID} className={styles.name}>
+              {site.name}
+            </h1>
             <p className={styles.role}>{site.title}</p>
             <p className={styles.intro}>{site.intro}</p>
 

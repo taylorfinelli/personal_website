@@ -20,12 +20,25 @@
   min-height: var(--nav-h);
 }
 
+/* The hero states the name at full size, so the header withholds it until the
+   hero heading scrolls behind us, then lifts it quietly into place. Hidden
+   state is inert: not clickable, and React drops it from the tab order. */
 .brand {
   font-family: var(--f-display);
   font-size: 1.1875rem;
   letter-spacing: -0.015em;
   padding-block: 0.5rem;
-  transition: color var(--dur) var(--ease);
+  opacity: 0;
+  transform: translateY(5px);
+  pointer-events: none;
+  transition: opacity 420ms var(--ease), transform 420ms var(--ease),
+    color var(--dur) var(--ease);
+}
+
+.brand[data-visible='true'] {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
 }
 
 .brand:hover {
