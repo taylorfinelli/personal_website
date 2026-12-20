@@ -31,10 +31,12 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Matches .organization in the experience list — both are entry titles in a
+   rail-based list, so they share one size. */
 .name {
-  font-size: var(--t-project);
+  font-size: var(--t-h3);
   line-height: var(--heading-lh);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .category {
@@ -101,6 +103,6 @@
 
   /* Centre the row number on the project name. */
   .number {
-    padding-top: var(--rail-offset-project);
+    padding-top: var(--rail-offset-h3);
   }
 }

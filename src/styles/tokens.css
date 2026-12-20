@@ -20,7 +20,6 @@
   --t-display: clamp(3.25rem, 2rem + 5.5vw, 5.75rem); /* 52 → 92 */
   --t-h2: clamp(2rem, 1.45rem + 2.1vw, 2.75rem); /* 32 → 44 */
   --t-h3: clamp(1.25rem, 1.1rem + 0.55vw, 1.5rem); /* 20 → 24 */
-  --t-project: clamp(1.5rem, 1.25rem + 1vw, 1.875rem); /* 24 → 30 */
   --t-lede: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem); /* 17 → 20 */
   --t-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem); /* 16 → 18 */
   --t-small: 0.9375rem; /* 15 */
@@ -57,9 +56,6 @@
    */
   --rail-offset-h2: calc((var(--heading-lh) * var(--t-h2) - var(--rail-lh) * var(--t-meta)) / 2);
   --rail-offset-h3: calc((var(--heading-lh) * var(--t-h3) - var(--rail-lh) * var(--t-meta)) / 2);
-  --rail-offset-project: calc(
-    (var(--heading-lh) * var(--t-project) - var(--rail-lh) * var(--t-meta)) / 2
-  );
 
   /* ---------- Motion ---------- */
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
