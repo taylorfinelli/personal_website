@@ -24,6 +24,8 @@
   --t-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem); /* 16 → 18 */
   --t-small: 0.9375rem; /* 15 */
   --t-meta: 0.8125rem; /* 13 */
+  /* The name set in the display face, as a wordmark: header and footer. */
+  --t-brand: 1.1875rem; /* 19 */
 
   /* Unitless line heights, shared so every left-rail label can be centred
      against the type it sits beside arithmetically rather than by eye.

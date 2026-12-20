@@ -25,7 +25,7 @@
    state is inert: not clickable, and React drops it from the tab order. */
 .brand {
   font-family: var(--f-display);
-  font-size: 1.1875rem;
+  font-size: var(--t-brand);
   letter-spacing: -0.015em;
   padding-block: 0.5rem;
   opacity: 0;
@@ -147,7 +147,7 @@
   display: block;
   padding-block: 0.85rem;
   border-bottom: 1px solid var(--c-rule);
-  font-size: 1.0625rem;
+  font-size: var(--t-body);
   color: var(--c-text);
 }
 
