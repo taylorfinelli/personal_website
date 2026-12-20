@@ -38,14 +38,4 @@ export const projects: Project[] = [
       'A social fitness application designed to help users track workouts and share their fitness journey with others. Built as a university senior design project using a modern mobile and backend technology stack.',
     topics: ['React Native', 'Expo', 'PostgreSQL', 'tRPC'],
   },
-  {
-    name: 'EMPOWER UNLV',
-    category: 'Public health · Web engineering',
-    description:
-      'Contributed to the digital infrastructure of a university research initiative that uses wastewater surveillance to inform public health efforts across Southern Nevada.',
-    topics: ['Web development', 'Cloud infrastructure', 'Public health technology'],
-    links: [
-      { label: 'View the repository', href: 'https://github.com/taylorfinelli/EMPOWER-UNLV' },
-    ],
-  },
 ];

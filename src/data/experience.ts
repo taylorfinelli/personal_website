@@ -36,7 +36,7 @@ const entries: ExperienceEntry[] = [
         period: 'March 2024 — January 2025',
         end: '2025-01',
         description:
-          'Modernized a university public health research website using React, TypeScript, and cloud infrastructure, with an emphasis on maintainability, security, and usability.',
+          'Modernized the website for a university research initiative that uses wastewater surveillance to inform public health efforts across Southern Nevada. Rebuilt it with React, TypeScript, and cloud infrastructure, with an emphasis on maintainability, security, and usability.',
       },
     ],
   },
@@ -49,7 +49,7 @@ const entries: ExperienceEntry[] = [
         period: 'May 2024 — August 2024',
         end: '2024-08',
         description:
-          'Developed features for internal workflow management applications, applying graph algorithms to model complex task dependencies. Collaborated with engineers and customers to translate operational requirements into practical software solutions.',
+          "Designed and built a dependency graph visualizer for an internal data pipeline orchestration platform, mapping an account's entire task hierarchy, including dependencies that span multiple workflows. Reconstructed large, multi-layered graphs from separate job and relationship data stores, supporting both upstream and downstream exploration, and added keyword search that isolates a matching job and automatically expands the path to it.",
       },
     ],
   },
@@ -62,7 +62,7 @@ const entries: ExperienceEntry[] = [
         period: 'August 2020 — August 2024',
         end: '2024-08',
         description:
-          "Maintained and improved the university newspaper's digital presence, supporting website operations, content publishing, accessibility, and user experience.",
+          "Rebuilt the university newspaper's website on a modern content management platform, giving it a refreshed visual design and a simpler article publishing workflow. Owned day-to-day site operations, kept weekly articles published on schedule, and reviewed engagement KPIs with the editorial team to identify top-performing stories.",
       },
     ],
   },
@@ -75,7 +75,7 @@ const entries: ExperienceEntry[] = [
         period: 'August 2023 — July 2024',
         end: '2024-07',
         description:
-          'Supported undergraduate computer science students through office hours, tutoring, code reviews, and assignment feedback. Helped students understand algorithms, programming fundamentals, and software engineering concepts.',
+          'Taught programming fundamentals in the introductory computer science course, guiding students, many writing code for the first time, through office hours, one-on-one tutoring, code reviews, and detailed assignment feedback. Helped beginners build the problem-solving skills and confidence that carry them through the rest of the degree.',
       },
     ],
   },
@@ -88,7 +88,7 @@ const entries: ExperienceEntry[] = [
         period: 'June 2023 — September 2023',
         end: '2023-09',
         description:
-          'Built full-stack features for internal engineering tools using TypeScript, React, and Java. Developed functionality that improved how users visualize and understand information across complex workflows.',
+          'Built a workflow visualizer for an internal orchestration platform powering interdependent business intelligence pipelines, giving users an at-a-glance view of task status across complex workflows. Shipped UI enhancements and bug fixes throughout the platform using TypeScript, React, and Java.',
       },
     ],
   },
@@ -101,7 +101,7 @@ const entries: ExperienceEntry[] = [
         period: 'September 2021 — May 2022',
         end: '2022-05',
         description:
-          'Contributed to the development and management of web content, including text, images, video, and other multimedia elements. Collaborated with fellow interns to plan and deliver improvements to the website.',
+          "Managed content for a public-facing federal website serving veterans and their families, producing and publishing text, imagery, video, and multimedia. Partnered with a team of interns to plan and ship improvements to the site's content and user experience.",
       },
     ],
   },
@@ -114,7 +114,7 @@ const entries: ExperienceEntry[] = [
         period: 'August 2021 — May 2023',
         end: '2023-05',
         description:
-          'Provided hands-on technical support, diagnosed hardware and software issues, and helped customers understand and resolve technical problems. Developed strong communication and problem-solving skills while working directly with people from diverse technical backgrounds.',
+          'Diagnosed and resolved hardware and software issues at a high-traffic Las Vegas Strip location, communicating clearly with customers from around the world, often across language barriers. Maintained a 100% customer satisfaction rating for the entire tenure while consistently handling one of the highest appointment volumes on the team.',
       },
     ],
   },
