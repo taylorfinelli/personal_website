@@ -13,8 +13,8 @@ export const projects: Project[] = [
     name: 'AI Evaluation Tooling',
     category: 'Applied AI · Professional work',
     description:
-      'Designed and developed evaluation tooling using large language models to assess AI-generated outputs. The work focused on improving evaluation workflows and enabling more structured assessment of AI system performance.',
-    topics: ['LLM evaluation', 'Automation', 'AI reliability'],
+      "An LLM-as-a-judge platform that evaluates personalized recommendations against a customer's shopping context, flagging defects such as incompatible accessories, out-of-season products, and premature replenishment suggestions. A multi-tenant architecture lets each team run evaluations on its own Bedrock capacity and keep results in its own storage, while a companion console surfaces every flagged recommendation with the model's reasoning, defect type, and relevance score. The visibility it created helped teams substantially reduce their recommendation defect rates.",
+    topics: ['LLM-as-a-judge', 'Amazon Bedrock', 'Multi-tenant architecture'],
   },
   {
     name: 'Small Business AI Automation',
