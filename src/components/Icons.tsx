@@ -41,6 +41,23 @@ export function MailIcon() {
   );
 }
 
+export function CopyIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" {...base}>
+      <rect width="14" height="14" x="8" y="8" rx="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+    </svg>
+  );
+}
+
+export function CheckIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" {...base}>
+      <path d="M20 6 9 17l-5-5" />
+    </svg>
+  );
+}
+
 export function ArrowIcon({ direction = 'right' }: { direction?: 'right' | 'down' }) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" {...base} data-direction={direction}>

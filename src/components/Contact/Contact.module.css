@@ -14,6 +14,7 @@
 }
 
 .row {
+  position: relative;
   border-bottom: 1px solid var(--c-rule);
 }
 
@@ -70,6 +71,43 @@
 
 .link:hover .arrow {
   transform: translateX(4px);
+}
+
+/* ---------- Copy button ---------- */
+
+/* Floated just left of the row's arrow so every arrow stays in one column. */
+.copy {
+  position: absolute;
+  top: 50%;
+  right: calc(16px + 0.5rem);
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: var(--c-text-2);
+  font: inherit;
+  cursor: pointer;
+  transition: color var(--dur) var(--ease), background-color var(--dur) var(--ease);
+}
+
+.copy:hover,
+.copy:focus-visible {
+  color: var(--c-accent);
+  background-color: var(--c-bg);
+}
+
+.copy[data-copied='true'] {
+  color: var(--c-accent);
+}
+
+/* Keep a long value from running underneath the copy button. */
+.link[data-copyable='true'] .value {
+  padding-right: 3rem;
 }
 
 @media (max-width: 29.99rem) {
