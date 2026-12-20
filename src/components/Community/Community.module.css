@@ -1,3 +1,5 @@
+/* Matches the Selected work intro, so the award reads as context for the
+   section rather than as a callout competing with it. */
 .intro {
   max-width: var(--w-measure);
   margin-top: -0.5rem;
@@ -12,13 +14,36 @@
 }
 
 .entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem clamp(1.5rem, 3vw, 2.75rem);
   padding-block: clamp(1.5rem, 3vw, 2.25rem);
   border-top: 1px solid var(--c-rule);
-  max-width: 62ch;
 }
 
 .entry:last-child {
   padding-bottom: 0;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: 50% 70%;
+  border-radius: 3px;
+}
+
+@media (min-width: 42rem) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr) clamp(13rem, 21vw, 15rem);
+  }
+
+  .photo {
+    aspect-ratio: 4 / 3;
+    object-position: center;
+  }
 }
 
 .organization {
@@ -45,28 +70,4 @@
   margin-top: 0.75rem;
   color: var(--c-text-2);
   line-height: 1.7;
-}
-
-/* The volunteer award is emphasised typographically rather than with a badge. */
-.recognition {
-  position: relative;
-  margin-top: 1.25rem;
-  padding-top: 1.125rem;
-  padding-left: clamp(0.875rem, 2vw, 1.25rem);
-  border-top: 1px solid var(--c-rule);
-  font-family: var(--f-display);
-  font-style: italic;
-  font-size: var(--t-lede);
-  line-height: 1.45;
-  color: var(--c-text);
-}
-
-.recognition::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 1.125rem;
-  bottom: 0.15rem;
-  width: 2px;
-  background-color: var(--c-accent);
 }

@@ -59,14 +59,11 @@ export interface CommunityEntry {
   organization: string;
   href?: string;
   description: string;
-  /**
-   * Typographically emphasised recognition line, rendered below the body.
-   * Split so only the award name carries the link, not the whole sentence.
-   */
-  recognition?: {
-    lead: string;
-    award: { label: string; href?: string };
-    trail: string;
+  photo: {
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
   };
 }
 
