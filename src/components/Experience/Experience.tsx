@@ -19,6 +19,7 @@ export default function Experience() {
                     <h4 className={styles.roleTitle}>{role.title}</h4>
                     <p className={styles.rolePeriod}>{role.period}</p>
                     <p className={styles.description}>{role.description}</p>
+                    {role.note && <p className={styles.note}>{role.note}</p>}
                   </li>
                 ))}
               </ol>

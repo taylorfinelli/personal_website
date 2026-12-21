@@ -16,7 +16,8 @@ const entries: ExperienceEntry[] = [
         period: 'October 2026 — Present',
         end: 'present',
         description:
-          'Build scalable software systems in an AI-focused organization, working at the intersection of backend engineering, distributed infrastructure, and applied artificial intelligence. Collaborate across engineering and product teams to deliver reliable solutions supporting customer experiences at scale.',
+          'Building the user interface and high-throughput read service for an upcoming customer-facing feature, with APIs designed to serve more than 100 million customers. Partner with engineering, applied science, product, UX, and PR teams to take the feature from design to launch.',
+        note: 'More details coming after launch.',
       },
       {
         title: 'Software Development Engineer I',

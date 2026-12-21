@@ -8,6 +8,8 @@ export interface Role {
   /** Sort key: end of the role as YYYY-MM, or "present" for a current role. */
   end: string;
   description: string;
+  /** Short aside shown below the description, e.g. for unreleased work. */
+  note?: string;
 }
 
 export interface ExperienceEntry {
