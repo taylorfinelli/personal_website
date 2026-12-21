@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { links } from '../../data/site';
+import { useCopyToClipboard } from '../../hooks/useCopyToClipboard';
 import { ArrowIcon, CheckIcon, CopyIcon, GithubIcon, LinkedInIcon, MailIcon } from '../Icons';
 import Section from '../Section/Section';
 import styles from './Contact.module.css';
@@ -45,21 +46,7 @@ const channels: Channel[] = [
  * it, since a button cannot be nested in an anchor.
  */
 function CopyButton({ value, label }: { value: string; label: string }) {
-  const [copied, setCopied] = useState(false);
-  const timer = useRef<number>();
-
-  useEffect(() => () => window.clearTimeout(timer.current), []);
-
-  async function copy() {
-    try {
-      await navigator.clipboard.writeText(value);
-    } catch {
-      return; // Clipboard unavailable or permission denied: leave the icon as is.
-    }
-    setCopied(true);
-    window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(() => setCopied(false), 2000);
-  }
+  const { copied, copy } = useCopyToClipboard();
 
   const action = `Copy ${label.toLowerCase()} address`;
 
@@ -68,7 +55,7 @@ function CopyButton({ value, label }: { value: string; label: string }) {
       <button
         type="button"
         className={styles.copy}
-        onClick={copy}
+        onClick={() => copy(value)}
         aria-label={action}
         title={copied ? 'Copied' : action}
         data-copied={copied}

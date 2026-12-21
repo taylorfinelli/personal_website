@@ -58,6 +58,14 @@ export function CheckIcon() {
   );
 }
 
+export function ChevronIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" {...base}>
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  );
+}
+
 export function ArrowIcon({ direction = 'right' }: { direction?: 'right' | 'down' }) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" {...base} data-direction={direction}>

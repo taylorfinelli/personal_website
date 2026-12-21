@@ -1,6 +1,7 @@
 import { HERO_NAME_ID } from '../../constants';
 import { heroMeta, links, site } from '../../data/site';
 import { ArrowIcon, GithubIcon, LinkedInIcon } from '../Icons';
+import EmailMenu from './EmailMenu';
 import styles from './Hero.module.css';
 
 export default function Hero() {
@@ -29,6 +30,7 @@ export default function Hero() {
             </div>
 
             <div className={styles.socials}>
+              <EmailMenu />
               <a
                 href={links.linkedin}
                 className={styles.social}
