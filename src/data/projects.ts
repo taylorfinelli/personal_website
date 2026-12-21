@@ -27,9 +27,12 @@ export const projects: Project[] = [
     name: 'ezrez',
     category: 'Applied AI · Independent project',
     description:
-      'An AI-powered resume tailoring application designed to help job seekers adapt their professional experience to individual job opportunities. The project explores how large language models can support personalized document generation and interactive career assistance.',
-    topics: ['Generative AI', 'Document generation', 'Full-stack development'],
-    links: [{ label: 'Visit myezrez.com', href: 'https://myezrez.com' }],
+      "An AI-powered application that tailors a job seeker's resume to a specific role. It merges past resumes into a single work history, compares that history with a job description, and asks targeted questions about the gaps, with an AI coach to help draw out concrete results. Claude then rewrites each bullet using only details the candidate has provided, and the finished resume is typeset as a one-page PDF. Long-running AI and document generation jobs run on AWS Lambda, and an interactive demo walks through the full experience with sample data.",
+    topics: ['Claude API', 'Next.js', 'AWS Lambda', 'Supabase'],
+    links: [
+      { label: 'Try the demo', href: 'https://www.myezrez.com/demo' },
+      { label: 'Visit myezrez.com', href: 'https://myezrez.com' },
+    ],
   },
   {
     name: 'Barbell',
