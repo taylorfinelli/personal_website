@@ -23,7 +23,7 @@ const entries: ExperienceEntry[] = [
         period: 'February 2025 — September 2026',
         end: '2026-09',
         description:
-          'Designed and developed cloud-native applications, internal engineering tools, and backend services. Contributed to AI evaluation tooling, workflow automation, and systems that improve the reliability and efficiency of engineering operations.',
+          'Focused on applied AI for personalization. Built an LLM-based system that catches defects in personalized recommendations, and a customer insights AI agent that lets teams dig into the shopping context behind the recommendations and search results customers see.',
       },
     ],
   },

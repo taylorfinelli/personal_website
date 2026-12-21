@@ -21,7 +21,7 @@ export const projects: Project[] = [
     category: 'Applied AI · Independent project',
     description:
       'Designed and implemented AI-powered automation workflows for a Vietnamese coffee business, integrating existing business tools to automate sales analysis and vendor opportunity discovery. Leveraged event-driven and scheduled workflows to deliver actionable business intelligence while minimizing infrastructure costs and operational complexity.',
-    topics: ['AI automation', 'Event-driven workflows', 'Square POS', 'Business intelligence'],
+    topics: ['AI automation', 'Event-driven workflows', 'Business intelligence'],
   },
   {
     name: 'ezrez',
